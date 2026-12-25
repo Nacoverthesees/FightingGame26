@@ -5,6 +5,7 @@ import com.byZincn.fg26.m_system.functional_unit.Window;
 import com.byZincn.fg26.m_system.functional_unit.Clock;
 
 
+import com.byZincn.fg26.s_system.scenes.SceneManager;
 import org.lwjgl.glfw.GLFW;
 
 public class Maintain {
@@ -19,6 +20,9 @@ public class Maintain {
 
             //update render
             Render.update();
+
+            //update SceneManager
+            SceneManager.maintain();
         }
     }
 }

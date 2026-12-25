@@ -12,6 +12,14 @@ public class Window {
         width = 1280;
         height = 720;
 
+        // Set OpenGL version to 3.3 Core Profile
+        GLFW.glfwWindowHint(GLFW.GLFW_CONTEXT_VERSION_MAJOR, 3);
+        GLFW.glfwWindowHint(GLFW.GLFW_CONTEXT_VERSION_MINOR, 3);
+        GLFW.glfwWindowHint(
+                GLFW.GLFW_OPENGL_PROFILE,
+                GLFW.GLFW_OPENGL_CORE_PROFILE
+        );
+
         Window.window = GLFW.glfwCreateWindow(
                 width,
                 height,
